@@ -1328,13 +1328,8 @@ body {
 }
 
 
-/* 曼谷行程大標：桌機保持單行，手機則自然換行避免溢出 */
+/* 行程主標題依卡片可用寬度自然換行，避免延伸覆蓋右側優惠與價格 */
 .trip-title-main {
-  white-space: nowrap;
-}
-
-@media (max-width: 700px) {
-  .trip-title-main {
-    white-space: normal;
-  }
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
