@@ -1326,3 +1326,15 @@ body {
   .trip-discount-tag { font-size: 11px; }
   .trip-card .trip-card-aside .trip-price { font-size: 16px; }
 }
+
+
+/* 曼谷行程大標：桌機保持單行，手機則自然換行避免溢出 */
+.trip-title-main {
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .trip-title-main {
+    white-space: normal;
+  }
+}
