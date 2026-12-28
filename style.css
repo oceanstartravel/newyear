@@ -1118,3 +1118,211 @@
     font-size: 14px;
   }
 }
+
+
+/* ===== 長者友善閱讀：放大文字、提高對比、增加點按空間 ===== */
+:root {
+  --text: #263442;
+  --muted: #4d5966;
+}
+
+body {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #263442;
+}
+
+.intro p {
+  color: #394653;
+  font-size: 18px;
+  line-height: 1.9;
+}
+
+.intro .eyebrow {
+  font-size: 14px;
+}
+
+.quick-nav {
+  gap: 12px;
+}
+
+.quick-nav a {
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 20px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.country-heading {
+  font-size: clamp(25px, 3vw, 31px);
+  line-height: 1.4;
+  padding: 15px 20px;
+}
+
+.destination-heading {
+  font-size: 24px;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.trip-list {
+  gap: 16px;
+}
+
+.trip-card {
+  padding: 22px 24px;
+  border-width: 1.5px;
+}
+
+.trip-card-main {
+  gap: 16px;
+}
+
+.trip-title {
+  font-size: 19px;
+  line-height: 1.75;
+  gap: 5px;
+}
+
+.trip-title-main {
+  font-size: 1.12em;
+  font-weight: 800;
+  color: #263b50;
+}
+
+.trip-title-feature {
+  font-size: 1em;
+  line-height: 1.7;
+  color: #3e4b58;
+}
+
+.trip-title-sub {
+  font-size: .9em;
+  line-height: 1.65;
+  color: #4b5967;
+}
+
+.trip-card .trip-date {
+  font-size: 17px;
+  line-height: 1.65;
+  color: #92201d;
+}
+
+.trip-discount-tag {
+  font-size: 15px;
+  line-height: 1.5;
+  padding: 7px 11px;
+}
+
+.trip-card .trip-card-aside .trip-price {
+  font-size: 22px;
+  min-height: 48px;
+  padding: 9px 15px;
+}
+
+.faq-item h3 {
+  font-size: 19px;
+}
+
+.faq-item p {
+  font-size: 18px;
+  color: #46515d;
+}
+
+.floating-contact a {
+  min-height: 58px;
+  font-size: 17px;
+}
+
+.header-actions a {
+  min-height: 44px;
+  font-size: 16px;
+}
+
+@media (max-width: 700px) {
+  body { font-size: 17px; }
+
+  .intro p {
+    font-size: 17px;
+    line-height: 1.85;
+  }
+
+  .quick-nav a {
+    min-height: 44px;
+    padding: 9px 16px;
+    font-size: 16px;
+  }
+
+  .country-heading {
+    font-size: 24px;
+    padding: 13px 14px;
+  }
+
+  .destination-heading {
+    font-size: 22px;
+  }
+
+  .trip-card {
+    padding: 16px 14px;
+    gap: 10px;
+  }
+
+  .trip-card-main { gap: 11px; }
+
+  .trip-title {
+    font-size: 17px;
+    line-height: 1.65;
+    gap: 4px;
+  }
+
+  .trip-title-main {
+    font-size: 1.1em;
+    line-height: 1.6;
+  }
+
+  .trip-title-feature {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .trip-title-sub {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  .trip-card .trip-date {
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  .trip-discount-tag {
+    font-size: 12px;
+    line-height: 1.4;
+    padding: 5px 6px;
+  }
+
+  .trip-card .trip-card-aside .trip-price {
+    min-height: 40px;
+    font-size: 18px;
+    padding: 7px 8px;
+  }
+
+  .floating-contact a {
+    min-height: 54px;
+    font-size: 15px;
+  }
+
+  .faq-item h3 { font-size: 18px; }
+  .faq-item p { font-size: 17px; }
+}
+
+@media (max-width: 380px) {
+  .trip-title { font-size: 16px; }
+  .trip-title-feature { font-size: 14px; }
+  .trip-title-sub { font-size: 13px; }
+  .trip-card .trip-date { font-size: 14px; }
+  .trip-discount-tag { font-size: 11px; }
+  .trip-card .trip-card-aside .trip-price { font-size: 16px; }
+}
